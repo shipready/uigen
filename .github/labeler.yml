@@ -1,0 +1,38 @@
+frontend:
+  - changed-files:
+    - any-glob-to-any-file:
+      - src/components/**
+      - src/app/**
+      - src/app/globals.css
+
+api:
+  - changed-files:
+    - any-glob-to-any-file:
+      - src/app/api/**
+      - src/actions/**
+
+tests:
+  - changed-files:
+    - any-glob-to-any-file:
+      - src/**/__tests__/**
+      - "**/*.test.ts"
+      - "**/*.test.tsx"
+
+ai:
+  - changed-files:
+    - any-glob-to-any-file:
+      - src/lib/prompts/**
+      - src/lib/provider.ts
+
+database:
+  - changed-files:
+    - any-glob-to-any-file:
+      - prisma/**
+
+config:
+  - changed-files:
+    - any-glob-to-any-file:
+      - "*.config.*"
+      - .github/**
+      - package.json
+      - tsconfig.json
